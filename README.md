@@ -77,7 +77,7 @@ The M code for all of them is in `powerquery/` and on the `PowerQuery` sheet of 
 | **Parameters** | The handful of values the queries read |
 | `Data_*` | What the load queries return |
 
-`Retail_Power_Query_Pipeline.pdf` is a 14-page preview for anyone who will not open Excel.
+`Retail_Power_Query_Pipeline.pdf` is a 12-page preview for anyone who will not open Excel.
 
 ## Rebuilding it
 
@@ -120,7 +120,7 @@ Set `pFolderPath` and `pReferencePath` to wherever you unzipped `data/`.
 
 ```
 Retail_Power_Query_Pipeline.xlsx   the deliverable
-Retail_Power_Query_Pipeline.pdf    preview, 14 pages
+Retail_Power_Query_Pipeline.pdf    preview, 12 pages
 dashboard-preview.png              the image above
 powerquery/                        the M code, one file per query
 scripts/                           make_source, build_fact, analyse, build_workbook, make_pdf, verify
