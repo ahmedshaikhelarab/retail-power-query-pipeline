@@ -1,5 +1,8 @@
 # Retail store performance — a Power Query pipeline
 
+By **Ahmed Shaikh ElArab** ([github.com/ahmedshaikhelarab](https://github.com/ahmedshaikhelarab)), 2026.
+Code is MIT, the workbook and analysis are CC BY-NC 4.0, the dataset keeps its own CC BY 4.0 - see [LICENSE.md](LICENSE.md).
+
 An Excel workbook that turns **24 messy monthly sales extracts** into one clean fact table,
 then answers three questions a retail manager actually has to decide on.
 
