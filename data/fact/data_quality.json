@@ -1,0 +1,19 @@
+{
+  "files_read": 24,
+  "rows_read": 1003162,
+  "blank_rows_dropped": 15,
+  "footer_rows_dropped": 6,
+  "rows_missing_key": 0,
+  "date_parse_failures": 0,
+  "quantity_failures": 0,
+  "duplicate_rows_removed": 14830,
+  "missing_price_lines": 3877,
+  "unmapped_country_lines": 0,
+  "lowercase_stockcodes_fixed": 4441,
+  "spaced_stockcodes_fixed": 39999,
+  "rows_clean": 988311,
+  "product_scope_top_n": 120,
+  "product_scope_share_of_sales": 0.322,
+  "months_covered": "2010-01 to 2011-12",
+  "markets": 43
+}

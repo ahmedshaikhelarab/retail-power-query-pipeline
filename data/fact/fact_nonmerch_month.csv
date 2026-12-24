@@ -1,0 +1,165 @@
+Month,LineType,NetSales,Lines
+2010-01,Bank charge,-767.99,1
+2010-01,Carriage,150.0,3
+2010-01,Discount,-216.78,6
+2010-01,Manual adjustment,6311.41,34
+2010-01,Postage,13501.86,89
+2010-01,Sample,0.0,2
+2010-02,Bank charge,-452.54,2
+2010-02,Carriage,200.0,4
+2010-02,Discount,-1509.7,5
+2010-02,Manual adjustment,-1370.35,38
+2010-02,Postage,8889.13,109
+2010-02,Sample,0.01,6
+2010-03,Bank charge,-1008.05,7
+2010-03,Carriage,300.0,9
+2010-03,Discount,-92.77,5
+2010-03,Manual adjustment,-158.37,129
+2010-03,Postage,13772.07,146
+2010-03,Sample,-1235.16,7
+2010-04,Adjustment,-53594.36,1
+2010-04,Bank charge,-1693.06,11
+2010-04,Carriage,350.0,7
+2010-04,Discount,-196.48,4
+2010-04,Manual adjustment,-1685.81,86
+2010-04,Postage,8395.86,118
+2010-04,Sample,-181.21,16
+2010-05,Bank charge,-545.28,5
+2010-05,Carriage,250.0,5
+2010-05,Discount,53.99,2
+2010-05,Manual adjustment,-329.12,47
+2010-05,Postage,8429.73,117
+2010-05,Sample,-283.44,3
+2010-06,Bank charge,-2096.01,9
+2010-06,Carriage,400.0,10
+2010-06,Discount,-340.1,9
+2010-06,Manual adjustment,-217.8,82
+2010-06,Postage,8043.48,126
+2010-06,Sample,-63.25,3
+2010-07,Adjustment,-44031.79,1
+2010-07,Bank charge,-559.66,6
+2010-07,Carriage,760.0,13
+2010-07,Discount,-232.15,7
+2010-07,Manual adjustment,-7762.52,46
+2010-07,Postage,9390.84,130
+2010-07,Sample,-127.74,5
+2010-08,Bank charge,-19268.38,5
+2010-08,Carriage,650.0,13
+2010-08,Discount,-758.46,10
+2010-08,Manual adjustment,3692.58,43
+2010-08,Postage,8981.3,111
+2010-08,Sample,-317.94,1
+2010-09,Bank charge,-361.81,6
+2010-09,Carriage,450.0,9
+2010-09,Discount,-407.91,8
+2010-09,Manual adjustment,2594.52,98
+2010-09,Postage,10010.32,150
+2010-09,Sample,0.0,1
+2010-10,Adjustment,-38925.87,1
+2010-10,Bank charge,-720.4,5
+2010-10,Carriage,775.0,19
+2010-10,Discount,-1646.41,13
+2010-10,Manual adjustment,475.07,114
+2010-10,Postage,13076.56,166
+2010-10,Sample,-714.59,10
+2010-11,Bank charge,15.0,3
+2010-11,Carriage,1265.0,30
+2010-11,Discount,-1726.14,20
+2010-11,Fee,0.0,2
+2010-11,Manual adjustment,-938.79,77
+2010-11,Postage,23380.0,179
+2010-11,Sample,0.0,3
+2010-12,Bank charge,-1047.3,3
+2010-12,Carriage,600.0,10
+2010-12,Discount,-693.98,8
+2010-12,Fee,-39243.08,7
+2010-12,Manual adjustment,-51.36,40
+2010-12,Postage,29003.19,123
+2010-12,Sample,-64.95,2
+2011-01,Bank charge,-1035.15,2
+2011-01,Carriage,150.0,5
+2011-01,Discount,-22.97,1
+2011-01,Fee,-33341.73,2
+2011-01,Manual adjustment,-3400.56,24
+2011-01,Postage,18864.41,144
+2011-02,Bank charge,-960.13,4
+2011-02,Carriage,215.0,5
+2011-02,Discount,-284.99,4
+2011-02,Fee,-10834.05,2
+2011-02,Manual adjustment,-2934.27,27
+2011-02,Postage,13102.51,125
+2011-02,Sample,-808.68,27
+2011-03,Bank charge,-383.61,2
+2011-03,Carriage,750.0,15
+2011-03,Discount,-224.21,5
+2011-03,Fee,-10918.08,4
+2011-03,Manual adjustment,-3396.54,62
+2011-03,Postage,16705.72,163
+2011-03,Sample,-50.99,2
+2011-04,Bank charge,-460.69,2
+2011-04,Carriage,400.0,8
+2011-04,Discount,-1999.62,3
+2011-04,Manual adjustment,1452.79,43
+2011-04,Postage,10589.34,106
+2011-04,Sample,30.0,2
+2011-05,Bank charge,-594.92,4
+2011-05,Carriage,436.0,9
+2011-05,Discount,-94.42,7
+2011-05,Fee,-12883.23,2
+2011-05,Manual adjustment,-10578.36,43
+2011-05,Postage,15086.48,171
+2011-05,Sample,-419.55,10
+2011-06,Bank charge,-547.41,2
+2011-06,Carriage,535.0,13
+2011-06,Discount,-312.48,7
+2011-06,Fee,-10325.42,2
+2011-06,Manual adjustment,-39490.54,33
+2011-06,Postage,16809.44,177
+2011-06,Sample,-625.51,7
+2011-07,Bank charge,-21.9,1
+2011-07,Carriage,500.0,11
+2011-07,Discount,-164.03,5
+2011-07,Fee,-10881.09,2
+2011-07,Manual adjustment,-4141.66,66
+2011-07,Postage,17970.26,158
+2011-07,Sample,0.0,1
+2011-08,Adjustment,-11062.06,3
+2011-08,Bank charge,-773.92,3
+2011-08,Carriage,400.0,8
+2011-08,Discount,-1013.04,14
+2011-08,Donation,-1.6,1
+2011-08,Fee,-22487.17,4
+2011-08,Manual adjustment,-2793.66,29
+2011-08,Postage,18495.52,139
+2011-08,Sample,-799.2,5
+2011-09,Bank charge,-336.27,4
+2011-09,Carriage,900.0,18
+2011-09,Discount,-326.87,7
+2011-09,Donation,-1137.43,5
+2011-09,Fee,-12950.11,2
+2011-09,Manual adjustment,-656.09,45
+2011-09,Postage,20503.77,169
+2011-09,Sample,0.0,2
+2011-10,Bank charge,-542.07,5
+2011-10,Carriage,700.0,14
+2011-10,Discount,-56.08,3
+2011-10,Donation,-2300.63,5
+2011-10,Fee,-14070.18,3
+2011-10,Manual adjustment,-1421.57,82
+2011-10,Postage,25467.59,188
+2011-10,Sample,-151.04,5
+2011-11,Bank charge,-487.27,4
+2011-11,Carriage,1150.0,24
+2011-11,Discount,-474.85,12
+2011-11,Donation,-3393.33,4
+2011-11,Fee,-14163.4,2
+2011-11,Manual adjustment,63.26,59
+2011-11,Postage,46410.73,234
+2011-11,Sample,-83.88,3
+2011-12,Bank charge,15.0,1
+2011-12,Carriage,200.0,4
+2011-12,Discount,-28.68,1
+2011-12,Donation,-1100.44,1
+2011-12,Fee,-29422.96,2
+2011-12,Manual adjustment,32.77,14
+2011-12,Postage,22597.48,70

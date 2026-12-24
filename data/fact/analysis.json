@@ -1,0 +1,154 @@
+{
+  "period_2010": "Jan-Nov 2010",
+  "period_2011": "Jan-Nov 2011",
+  "gross_2010": 8573163.0,
+  "gross_2011": 8823016.0,
+  "net_2010": 8350825.0,
+  "net_2011": 8540534.0,
+  "returns_2010": 222338.0,
+  "returns_2011": 282482.0,
+  "units_2010": 4824168,
+  "units_2011": 4586868,
+  "invoices_2010": 24670,
+  "invoices_2011": 22303,
+  "rate_2010": 2.59,
+  "rate_2011": 3.2,
+  "gross_yoy_pct": 2.9,
+  "net_yoy_pct": 2.3,
+  "returns_yoy_pct": 27.1,
+  "units_yoy_pct": -4.9,
+  "invoices_yoy_pct": -9.6,
+  "aov_2010": 339.0,
+  "aov_2011": 383.0,
+  "aov_yoy_pct": 13.0,
+  "peak_month": "2011-11",
+  "peak_share_pct": 8.4,
+  "oct_nov_share_pct": 29.2,
+  "weakest_month": "2011-04",
+  "weakest_value": 480773.0,
+  "peak_value": 1422494.0,
+  "peak_vs_avg_multiple": 1.85,
+  "uk_share_pct": 85.2,
+  "top_markets": [
+    {
+      "market": "United Kingdom",
+      "net": 15405193.0,
+      "share": 85.18
+    },
+    {
+      "market": "EIRE",
+      "net": 584013.0,
+      "share": 3.23
+    },
+    {
+      "market": "Netherlands",
+      "net": 528449.0,
+      "share": 2.92
+    },
+    {
+      "market": "Germany",
+      "net": 364838.0,
+      "share": 2.02
+    },
+    {
+      "market": "France",
+      "net": 287038.0,
+      "share": 1.59
+    },
+    {
+      "market": "Australia",
+      "net": 165678.0,
+      "share": 0.92
+    }
+  ],
+  "export_share_pct": 14.8,
+  "fastest_export": [
+    {
+      "market": "Australia",
+      "yoy_pct": 362.4,
+      "net_2011": 135446.0
+    },
+    {
+      "market": "Spain",
+      "yoy_pct": 94.8,
+      "net_2011": 49650.0
+    },
+    {
+      "market": "France",
+      "yoy_pct": 57.9,
+      "net_2011": 166661.0
+    }
+  ],
+  "worst_market_return_rate": {
+    "market": "Spain",
+    "rate": 14.4
+  },
+  "worst_sku_returns": [
+    {
+      "sku": "71477",
+      "name": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+      "rate": 18.4,
+      "returns": 7142.0
+    },
+    {
+      "sku": "84078A",
+      "name": "SET/4 WHITE RETRO STORAGE CUBES",
+      "rate": 12.1,
+      "returns": 5188.0
+    },
+    {
+      "sku": "48185",
+      "name": "DOOR MAT FAIRY CAKE",
+      "rate": 10.9,
+      "returns": 4665.0
+    }
+  ],
+  "return_gap_pt": 0.61,
+  "return_gap_value": 53820.0,
+  "return_half_gap_value": 26910.0,
+  "customers_2010": 4246,
+  "customers_2011": 4232,
+  "lapsed_customers": 1567,
+  "lapsed_revenue_2010": 1066743.0,
+  "retention_pct": 63.1,
+  "top1_share_pct": 30.1,
+  "top5_share_pct": 48.5,
+  "top10_share_pct": 59.7,
+  "top50_share_pct": 31.7,
+  "winback_20pct_value": 213349.0,
+  "winback_list_size": 200,
+  "top200_lapsed_value": 573715.0,
+  "sku_count_in_scope": 120,
+  "top10_sku_share_of_scope_pct": 23.9,
+  "nonmerch": {
+    "Adjustment": -147614.0,
+    "Bank charge": -34634.0,
+    "Carriage": 12486.0,
+    "Discount": -12769.0,
+    "Donation": -7933.0,
+    "Fee": -221520.0,
+    "Manual adjustment": -66705.0,
+    "Postage": 397478.0,
+    "Sample": -5897.0
+  },
+  "nonmerch_total": -87109.0,
+  "dq": {
+    "files_read": 24,
+    "rows_read": 1003162,
+    "blank_rows_dropped": 15,
+    "footer_rows_dropped": 6,
+    "rows_missing_key": 0,
+    "date_parse_failures": 0,
+    "quantity_failures": 0,
+    "duplicate_rows_removed": 14830,
+    "missing_price_lines": 3877,
+    "unmapped_country_lines": 0,
+    "lowercase_stockcodes_fixed": 4441,
+    "spaced_stockcodes_fixed": 39999,
+    "rows_clean": 988311,
+    "product_scope_top_n": 120,
+    "product_scope_share_of_sales": 0.322,
+    "months_covered": "2010-01 to 2011-12",
+    "markets": 43
+  }
+}
