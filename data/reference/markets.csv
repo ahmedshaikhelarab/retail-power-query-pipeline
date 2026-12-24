@@ -1,0 +1,44 @@
+Country,Region,Currency
+Australia,Rest of World,AUD
+Austria,DACH,EUR
+Bahrain,Rest of World,BHD
+Belgium,France & Benelux,EUR
+Bermuda,Rest of World,BMD
+Brazil,Rest of World,BRL
+Canada,Rest of World,CAD
+Channel Islands,UK & Ireland,GBP
+Cyprus,Southern Europe,EUR
+Czech Republic,Rest of World,GBP
+Denmark,Nordics,DKK
+EIRE,UK & Ireland,EUR
+European Community,Rest of World,GBP
+Finland,Nordics,EUR
+France,France & Benelux,EUR
+Germany,DACH,EUR
+Greece,Southern Europe,EUR
+Hong Kong,Rest of World,HKD
+Iceland,Nordics,ISK
+Israel,Rest of World,ILS
+Italy,Southern Europe,EUR
+Japan,Rest of World,JPY
+Korea,Rest of World,KRW
+Lebanon,Rest of World,LBP
+Lithuania,Rest of World,GBP
+Malta,Southern Europe,EUR
+Netherlands,France & Benelux,EUR
+Nigeria,Rest of World,NGN
+Norway,Nordics,NOK
+Poland,Rest of World,GBP
+Portugal,Southern Europe,EUR
+RSA,Rest of World,ZAR
+Saudi Arabia,Rest of World,SAR
+Singapore,Rest of World,SGD
+Spain,Southern Europe,EUR
+Sweden,Nordics,SEK
+Switzerland,DACH,CHF
+Thailand,Rest of World,THB
+USA,Rest of World,USD
+United Arab Emirates,Rest of World,AED
+United Kingdom,UK & Ireland,GBP
+Unspecified,Rest of World,GBP
+West Indies,Rest of World,GBP
