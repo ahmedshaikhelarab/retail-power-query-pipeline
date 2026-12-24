@@ -1,3 +1,4 @@
 # Power Query queries are .m files, and GitHub's language detector reads that
-# extension as MATLAB. Keep them out of the language bar; the files stay as they are.
-*.m linguist-detectable=false
+# extension as MATLAB or Wolfram Language. Exclude them from the language bar.
+# The files themselves are unchanged.
+*.m linguist-detectable=false linguist-vendored=true
