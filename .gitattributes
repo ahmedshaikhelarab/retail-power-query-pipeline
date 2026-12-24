@@ -1,0 +1,3 @@
+# Power Query queries are .m files, and GitHub's language detector reads that
+# extension as MATLAB. Keep them out of the language bar; the files stay as they are.
+*.m linguist-detectable=false
